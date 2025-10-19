@@ -1,0 +1,24 @@
+{
+  "name": "backend-course-2025-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main-stream.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Andrewview/backend-course-2025-3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Andrewview/backend-course-2025-3/issues"
+  },
+  "homepage": "https://github.com/Andrewview/backend-course-2025-3#readme",
+  "dependencies": {
+    "commander": "^14.0.1",
+    "stream-json": "^1.9.1"
+  }
+}
